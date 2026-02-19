@@ -10,6 +10,7 @@ A collection of sample Gen AI applications built using **AWS Bedrock** and the *
 ## Table of Contents
 
 - [Features](#features)
+- [Documentation](#documentation)
 - [Prerequisites](#prerequisites)
 - [Installation](#installation)
 - [Project Structure](#project-structure)
@@ -25,6 +26,15 @@ A collection of sample Gen AI applications built using **AWS Bedrock** and the *
 - [Contributing](#contributing)
 - [Resources](#resources)
 - [License](#license)
+
+## Documentation
+
+| Document | Description |
+|----------|-------------|
+| [SETUP.md](SETUP.md) | Complete setup guide with AWS configuration and troubleshooting |
+| [TUTORIAL.md](TUTORIAL.md) | Step-by-step code explanations for all examples |
+| [DIAGRAMS.md](DIAGRAMS.md) | Architecture diagrams, class diagrams, and sequence diagrams |
+| [test_setup.py](test_setup.py) | Verification script to test your installation |
 
 ## Features
 
